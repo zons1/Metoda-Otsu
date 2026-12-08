@@ -113,3 +113,15 @@ extern "C" __declspec(dllexport) int __cdecl OtsuProcess(
 
     return t;
 }
+
+extern "C" __declspec(dllexport) void __cdecl OtsuHistogramRows(
+    uint8_t* data, int width, int stride, int y0, int y1, uint32_t* out)
+{
+    HistogramRows(data, width, stride, y0, y1, out);
+}
+
+extern "C" __declspec(dllexport) void __cdecl OtsuThresholdRows(
+    uint8_t* data, int width, int stride, int y0, int y1, int t)
+{
+    ThresholdRows(data, width, stride, y0, y1, t);
+}

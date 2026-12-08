@@ -10,8 +10,8 @@
     <Platforms>AnyCPU;x64</Platforms>
   </PropertyGroup>
 
-	<Target Name="CopyOtsuCpp" AfterTargets="Build">
-		<Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\bin\x64\$(Configuration)\OtsuCpp.dll"
+	<Target Name="CopyOtsuDlls" AfterTargets="Build">
+		<Copy SourceFiles="$(MSBuildProjectDirectory)\..\..\bin\x64\$(Configuration)\OtsuCpp.dll;$(MSBuildProjectDirectory)\..\..\bin\x64\$(Configuration)\OtsuAsm.dll"
 			  DestinationFolder="$(OutDir)"
 			  SkipUnchangedFiles="true" />
 	</Target>
